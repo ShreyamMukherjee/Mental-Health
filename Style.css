@@ -1,0 +1,206 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #5ed6df;
+  color: #111;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: transparent;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin: 0 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+}
+
+.auth-buttons a {
+  margin-left: 15px;
+  padding: 8px 15px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.login {
+  color: #111;
+}
+
+.signup {
+  background: white;
+  color: #111;
+  font-weight: bold;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.hero-img {
+  width: 250px;
+  margin: 20px auto;
+  display: block;
+}
+
+.hero-buttons .btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.primary {
+  background: white;
+  color: #111;
+  border: 1px solid #ccc;
+}
+
+.secondary {
+  color: #111;
+}
+
+/* About */
+.about {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.about-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.about .card {
+  background: #0f7c85;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 200px;
+  text-align: center;
+}
+
+/* Features */
+.features {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 28px;
+}
+
+.features h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #004aad;
+}
+
+.feature-tags span {
+  margin: 0 10px;
+  font-size: 16px;
+}
+
+.feature-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.features .card {
+  background: #0f7c85;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 200px;
+  text-align: center;
+}
+
+/* Contact */
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact-box {
+  background: linear-gradient(135deg, #004aad, #0f7c85);
+  color: #f5d36c;
+  padding: 30px;
+  border-radius: 15px;
+  display: inline-block;
+}
+
+.contact .quote {
+  font-style: italic;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.contact .motto {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+  color: white;
+  font-size: 14px;
+}
+.hero-image img {
+  width: 300px;       /* adjust size */
+  border-radius: 15px;
+  display: block;
+  margin: 20px auto;  /* centers image */
+}
